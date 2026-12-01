@@ -1,0 +1,49 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Backend
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Frontend
+node_modules/
+.next/
+out/
+build/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and reports
+*.log
+AUDIT_*.md
+_cleanup_backup/
+
+# Uploads and generated media
+uploads/
+outputs/
+*.png
+*.jpg
+*.jpeg
+*.webp
+!frontend/public/
+!frontend/public/**
+!backend/tests/fixtures/
+!backend/tests/fixtures/**
+
+# Coverage and temp
+coverage/
+*.tmp
